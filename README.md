@@ -6,7 +6,7 @@
 [![Backend Express](https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-green?logo=node.js)](https://expressjs.com/)
 [![Socket.IO](https://img.shields.io/badge/Realtime-Socket.IO-black?logo=socket.io)](https://socket.io/)
 [![Map](https://img.shields.io/badge/Map-Leaflet.js-199900?logo=leaflet)](https://leafletjs.com/)
-
+live demo link- https://aero-relief.vercel.app/
 ---
 
 ## 🎯 What It Does
@@ -17,7 +17,7 @@ AeroRelief simulates an intelligent drone delivery system for disaster zones whe
 2. **Assigns it by priority** — Medical emergencies first, then food, then supplies
 3. **Animates the drone** moving in real-time on a live map (step-by-step, once per second)
 4. **Completes delivery** and marks the drone as idle again for new requests
-
+5. our backend is host on render and frontend is on vercel 
 ---
 
 ## 🗂️ Project Structure
